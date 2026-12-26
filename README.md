@@ -387,6 +387,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Seedance 2.0](https://seed.bytedance.com/en/seedance2_0) - An image-to-video and text-to-video model developed by Niobotics ByteDance.
 - [MaxVideoAI](https://maxvideoai.com/examples) - A workspace for generating and comparing videos across multiple AI video models.
 - [HyperFrames](https://hyperframes.heygen.com/) - A framework for AI agents to render videos by writing HTML, CSS, and JavaScript. [#opensource](https://github.com/heygen-com/hyperframes)
+- [AIGC Ultra Prompt](https://prompts.aigcultra.com) - Browser-native AI video prompt builder, 8-model syntax converter, and side-by-side benchmark gallery (Muse Video 2, Kling 4.5, Seedance 2.6, Veo 3.1, MiniMax H3, HappyWan, FLUX 3.1, Gemini Omni). [#opensource](https://github.com/yygmind/aigc-ultra-video-prompts)
 
 ### Avatars
 
